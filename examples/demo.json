@@ -1,0 +1,18 @@
+{
+  "weights": {"installation": 1, "repair": 0.75, "inspection": 0.25},
+  "target": 3,
+  "technicians": [{"id":"T01","status":"active"},{"id":"T02","status":"active"},{"id":"T03","status":"off"}],
+  "work_orders": [
+    {"id":"WO01","kind":"installation","status":"completed","technician":"T01"},
+    {"id":"WO02","kind":"repair","status":"completed","technician":"T01"},
+    {"id":"WO03","kind":"inspection","status":"completed","technician":"T02"},
+    {"id":"WO04","kind":"repair","status":"pending","technician":"T02"}
+  ],
+  "start": [0,0], "capacity": 3,
+  "stops": [
+    {"id":"S01","x":2,"y":0,"priority":1},
+    {"id":"S02","x":1,"y":0,"priority":0},
+    {"id":"S03","x":4,"y":0,"priority":1},
+    {"id":"S04","x":5,"y":1,"priority":0}
+  ]
+}
